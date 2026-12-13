@@ -66,7 +66,7 @@
 - OpenGL ES 2.0 capable GPU.
 - A compatible device.
 - Android-compatible game controller recommended.
-- Unreal [v200 retail game data](https://archive.org/search?tab=all&query=unreal+v1.200).
+- Unreal v200 retail game data.
 
 > [!IMPORTANT]
 > ## Installation procedere
